@@ -1,0 +1,20 @@
+FarsiDub Android — Source-Available License
+Copyright (c) 2026 Shayan Maher (FarsiDub)
+
+1. Binary Distribution (APK):
+   You are permitted to download, install, and use the official FarsiDub Android APK
+   free of charge for personal, non-commercial use. You may share unmodified copies
+   of the official APK provided you include attribution and a link to this repository.
+
+2. Public Files & Documentation:
+   The public interface files, manifest, and documentation included in this repository
+   (`public-api/`, `docs/`, `README.md`, `ARCHITECTURE.md`) are provided for transparency,
+   security auditing, and educational reference.
+
+3. Restrictions:
+   - You may not reverse-engineer, decompile, repackage, or sell modified versions of
+     the FarsiDub APK as your own product without explicit written permission.
+   - Core proprietary components not included in this repository remain All Rights Reserved.
+
+4. Disclaimer:
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
