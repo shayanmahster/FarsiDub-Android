@@ -24,6 +24,6 @@ flowchart LR
    - اتصال از طریق WebSocket استاندارد `BidiGenerateContent` در API جمنای.
    - پشتیبانی از هر دو مدل `gemini-4-live` (مکالمه و دوبله صوتی با کمترین تأخیر) و `gemini-4-live-translate` (مجهز به `translationConfig` با زبان مقصد `fa`).
 
-4. **رابط کاربری (Jetpack Compose Material 3):**
-   - طراحی کاملاً راست‌به‌چپ (RTL) و تیره.
-   - ارتباط واکنش‌گرا با سرویس پس‌زمینه از طریق `StateFlow`.
+4. **رابط کاربری (Jetpack Compose Material 3 + Canvas):**
+   - طراحی راست‌به‌چپ (RTL) با فونت **وزیرمتن (Vazirmatn)** در ۳ تب مستقل (**استودیو**، **متن زنده**، **تنظیمات**).
+   - ویزوالایزر صوتی و مترهای LED زنده مبتنی بر `Canvas` متصل به `StateFlow` سرویس پس‌زمینه.

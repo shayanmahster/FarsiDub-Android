@@ -5,7 +5,7 @@
 **دوبله زنده و هم‌زمان ویدیوها به فارسی با هوش مصنوعی Gemini 4 Live**  
 *Real-time Persian (Farsi) AI Live Audio Dubbing for Android*
 
-[![Version](https://img.shields.io/badge/release-v1.0.0-3B82F6?style=for-the-badge)](https://github.com/shayanmahster/FarsiDub-Android/releases/latest)
+[![Version](https://img.shields.io/badge/release-v1.1.0-14B8A6?style=for-the-badge)](https://github.com/shayanmahster/FarsiDub-Android/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-10%2B%20(API%2029%2B)-22C55E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/shayanmahster/FarsiDub-Android/releases/latest)
 [![AI Engine](https://img.shields.io/badge/Gemini%204%20Live-OpenAI%20Realtime-9333EA?style=for-the-badge)](https://ai.google.dev/)
 [![License](https://img.shields.io/badge/License-Source--Available-71717A?style=for-the-badge)](./LICENSE)
@@ -35,17 +35,22 @@
 - **حالت میکروفون:** مناسب برای دوبله زنده صدای تلویزیون، لپ‌تاپ یا مکالمات محیط.
 - **بدون اکو و بازگشت صدا:** پیکربندی شده با `android:allowAudioPlaybackCapture="false"` در [AndroidManifest.xml](./public-api/AndroidManifest.xml) تا صدای خروجی دوبله دوباره ضبط نشود.
 - **اجرا در پس‌زمینه:** سرویس پس‌زمینه (`Foreground Service`) همراه با دکمه توقف سریع در نوار اعلان.
-- **کنترل کامل روی صدا و سرعت:** انتخاب ۸ صدای مرد/زن، سه حالت سرعت (۲ تا ۵ ثانیه)، تقویت ورودی، ولوم دوبله و نمایش **متن زنده ترجمه فارسی**.
+- **رابط کاربری استودیویی با فونت فارسی وزیرمتن (Vazirmatn):**
+  - معماری ۳ تبه استاندارد (**استودیو**، **متن زنده**، **تنظیمات**).
+  - مرکز فرمان دایره‌ای (`StudioVoiceOrb`) با اکولایزر ۴۰بانده واکنش‌گرا به صدای ورودی و خروجی و تایمر زنده جلسه.
+  - نمایشگر سطح صدای LED سگمنت‌بندی‌شده (`LedVuMeter`)، کاروسل انتخاب گوینده و کنترل ولوم/تقویت ورودی.
+  - صفحه مجزای زیرنویس زنده فارسی با قابلیت تغییر اندازه فونت، کپی و اشتراک‌گذاری متن.
+- **کنترل کامل روی صدا و سرعت:** انتخاب ۸ صدای مرد/زن، سه حالت سرعت (۲ تا ۵ ثانیه)، تقویت ورودی، ولوم دوبله و دستورالعمل سفارشی.
 - **حریم خصوصی ۱۰۰٪:** کلیدهای API فقط به‌صورت محلی روی گوشی ذخیره می‌شوند و ارتباط مستقیم با سرور رسمی Google / OpenAI برقرار می‌شود.
 
 ---
 
 ## 📥 دانلود و نصب
 
-1. به بخش **[Releases](https://github.com/shayanmahster/FarsiDub-Android/releases/latest)** بروید و فایل `FarsiDub-Android-v1.0.0.apk` را دانلود کنید.
+1. به بخش **[Releases](https://github.com/shayanmahster/FarsiDub-Android/releases/latest)** بروید و فایل `FarsiDub-Android-v1.1.0.apk` را دانلود کنید.
 2. فایل APK را روی گوشی اندرویدی خود (اندروید ۱۰ یا بالاتر) نصب کنید.
-3. وارد بخش **تنظیمات** برنامه شوید و کلید **Gemini API** (از [Google AI Studio](https://aistudio.google.com/apikey)) را وارد کنید.
-4. منبع صدا را روی **صدای داخلی گوشی** بگذارید، دکمه **شروع دوبله زنده به فارسی** را بزنید و ویدیو را پخش کنید.
+3. وارد تب **تنظیمات** شوید، روی **«دریافت کلید رایگان»** بزنید و کلید **Gemini API** خود را از [Google AI Studio](https://aistudio.google.com/apikey) بسازید و ثبت کنید.
+4. در تب **استودیو** منبع صدا را روی **صدای داخلی گوشی** بگذارید، دکمه مرکزی **شروع دوبله** را بزنید و ویدیو را پخش کنید.
 
 ---
 
